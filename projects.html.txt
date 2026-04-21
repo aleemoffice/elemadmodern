@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Projects | Elemad Modern for Contracting Co.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a href="index.html" class="logo">
+      <img src="assets/logo.png" alt="Elemad Modern Logo">
+      <div class="logo-text">
+        <span class="logo-name">Elemad Modern for Contracting Co.</span>
+        <span class="logo-tagline">Civil • Architectural • MEP Contracting</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="contact.html">Contact</a>
+      <a href="index-ar.html" class="lang-switch">العربية</a>
+      <button id="darkToggle" class="dark-toggle">🌙</button>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Our Projects</h1>
+    <p>Selected works showcasing our engineering and construction capabilities.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <div class="project-card fade-up">
+      <h3>Commercial Building Development</h3>
+      <p>
+        Full civil, architectural, and MEP execution for a multi‑story commercial facility, including structural works, façade systems, HVAC, electrical distribution, and plumbing networks.
+      </p>
+    </div>
+
+    <div class="project-card fade-up">
+      <h3>Residential Villa Construction</h3>
+      <p>
+        Turnkey construction of a luxury villa, featuring reinforced concrete structure, high‑end interior finishes, and complete MEP installations.
+      </p>
+    </div>
+
+    <div class="project-card fade-up">
+      <h3>Industrial Warehouse Facility</h3>
+      <p>
+        Execution of steel structure works, concrete flooring, electrical systems, fire protection networks, and mechanical ventilation systems.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <h4>Elemad Modern for Contracting Co.</h4>
+      <p>Engineering Excellence in Civil, Architectural & MEP Works</p>
+      <p>Jeddah, Saudi Arabia</p>
+    </div>
+
+    <div>
+      <h4>Contact</h4>
+      <p>Email: info@elemadmodern.com</p>
+      <p>Phone: +966542647114</p>
+    </div>
+
+    <div>
+      <h4>Links</h4>
+      <p><a href="services.html">Services</a></p>
+      <p><a href="projects.html">Projects</a></p>
+      <p><a href="privacy.html">Privacy Policy</a></p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Elemad Modern for Contracting Co.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

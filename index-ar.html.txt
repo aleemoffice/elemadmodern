@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>شركة العماد الحديثة للمقاولات</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="rtl">
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a href="index-ar.html" class="logo">
+      <img src="assets/logo.png" alt="شعار شركة العماد الحديثة">
+      <div class="logo-text">
+        <span class="logo-name">شركة العماد الحديثة للمقاولات</span>
+        <span class="logo-tagline">الأعمال المدنية • المعمارية • الميكانيكية والكهربائية</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index-ar.html" class="active">الرئيسية</a>
+      <a href="about-ar.html">من نحن</a>
+      <a href="services-ar.html">الخدمات</a>
+      <a href="projects-ar.html">المشاريع</a>
+      <a href="contact-ar.html">اتصل بنا</a>
+      <a href="index.html" class="lang-switch">English</a>
+      <button id="darkToggle" class="dark-toggle">🌙</button>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container">
+    <h1 class="fade-up">التميز الهندسي في الأعمال المدنية والمعمارية والميكانيكية والكهربائية</h1>
+    <p class="fade-up">نقدم حلول مقاولات عالية الجودة في جميع أنحاء المملكة العربية السعودية.</p>
+
+    <div class="hero-actions fade-up">
+      <a href="services-ar.html" class="btn btn-primary">عرض الخدمات</a>
+      <a href="contact-ar.html" class="btn btn-outline">طلب استشارة</a>
+      <a href="https://purelymail.com/login" class="btn btn-outline" target="_blank">تسجيل دخول الموظفين</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container two-column">
+
+    <div class="fade-up">
+      <h2>من نحن</h2>
+      <p>
+        شركة العماد الحديثة للمقاولات هي شركة هندسية متخصصة في تقديم حلول متكاملة في مجالات الأعمال المدنية والمعمارية والميكانيكية والكهربائية. نلتزم بتقديم مشاريع عالية الجودة وفق أعلى المعايير الهندسية وبإدارة احترافية تضمن الدقة والسلامة والكفاءة.
+      </p>
+      <a href="about-ar.html" class="btn btn-primary">المزيد عنا</a>
+    </div>
+
+    <div class="fade-up">
+      <img src="assets/architectural-main.jpg" class="home-image" alt="صورة هندسية">
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <h4>شركة العماد الحديثة للمقاولات</h4>
+      <p>التميز الهندسي في الأعمال المدنية والمعمارية والميكانيكية والكهربائية</p>
+      <p>جدة، المملكة العربية السعودية</p>
+    </div>
+
+    <div>
+      <h4>تواصل معنا</h4>
+      <p>البريد الإلكتروني: info@elemadmodern.com</p>
+      <p>الهاتف: +966542647114</p>
+    </div>
+
+    <div>
+      <h4>روابط</h4>
+      <p><a href="services-ar.html">الخدمات</a></p>
+      <p><a href="projects-ar.html">المشاريع</a></p>
+      <p><a href="privacy-ar.html">سياسة الخصوصية</a></p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> شركة العماد الحديثة للمقاولات</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

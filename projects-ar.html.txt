@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>المشاريع | شركة العماد الحديثة للمقاولات</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="rtl">
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a href="index-ar.html" class="logo">
+      <img src="assets/logo.png" alt="شعار شركة العماد الحديثة">
+      <div class="logo-text">
+        <span class="logo-name">شركة العماد الحديثة للمقاولات</span>
+        <span class="logo-tagline">الأعمال المدنية • المعمارية • الميكانيكية والكهربائية</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index-ar.html">الرئيسية</a>
+      <a href="about-ar.html">من نحن</a>
+      <a href="services-ar.html">الخدمات</a>
+      <a href="projects-ar.html" class="active">المشاريع</a>
+      <a href="contact-ar.html">اتصل بنا</a>
+      <a href="index.html" class="lang-switch">English</a>
+      <button id="darkToggle" class="dark-toggle">🌙</button>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>مشاريعنا</h1>
+    <p>نماذج من أعمالنا في مختلف القطاعات.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <div class="project-card fade-up">
+      <h3>تطوير مبنى تجاري</h3>
+      <p>
+        تنفيذ كامل للأعمال المدنية والمعمارية والميكانيكية والكهربائية لمبنى تجاري متعدد الأدوار، يشمل الهياكل الخرسانية، الواجهات، أنظمة التكييف، التوزيع الكهربائي، وشبكات السباكة.
+      </p>
+    </div>
+
+    <div class="project-card fade-up">
+      <h3>إنشاء فيلا سكنية</h3>
+      <p>
+        تنفيذ متكامل لفيلا سكنية فاخرة تشمل الهيكل الخرساني، التشطيبات الداخلية عالية الجودة، وأنظمة MEP كاملة.
+      </p>
+    </div>
+
+    <div class="project-card fade-up">
+      <h3>مستودع صناعي</h3>
+      <p>
+        تنفيذ أعمال الهياكل المعدنية، الأرضيات الخرسانية، الأنظمة الكهربائية، شبكات مكافحة الحريق، وأنظمة التهوية الصناعية.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <h4>شركة العماد الحديثة للمقاولات</h4>
+      <p>التميز الهندسي في الأعمال المدنية والمعمارية والميكانيكية والكهربائية</p>
+      <p>جدة، المملكة العربية السعودية</p>
+    </div>
+
+    <div>
+      <h4>تواصل معنا</h4>
+      <p>البريد الإلكتروني: info@elemadmodern.com</p>
+      <p>الهاتف: +966542647114</p>
+    </div>
+
+    <div>
+      <h4>روابط</h4>
+      <p><a href="services-ar.html">الخدمات</a></p>
+      <p><a href="projects-ar.html">المشاريع</a></p>
+      <p><a href="privacy-ar.html">سياسة الخصوصية</a></p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> شركة العماد الحديثة للمقاولات</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

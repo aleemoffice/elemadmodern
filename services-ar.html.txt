@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>الخدمات | شركة العماد الحديثة للمقاولات</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="rtl">
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a href="index-ar.html" class="logo">
+      <img src="assets/logo.png" alt="شعار شركة العماد الحديثة">
+      <div class="logo-text">
+        <span class="logo-name">شركة العماد الحديثة للمقاولات</span>
+        <span class="logo-tagline">الأعمال المدنية • المعمارية • الميكانيكية والكهربائية</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index-ar.html">الرئيسية</a>
+      <a href="about-ar.html">من نحن</a>
+      <a href="services-ar.html" class="active">الخدمات</a>
+      <a href="projects-ar.html">المشاريع</a>
+      <a href="contact-ar.html">اتصل بنا</a>
+      <a href="index.html" class="lang-switch">English</a>
+      <button id="darkToggle" class="dark-toggle">🌙</button>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>خدماتنا</h1>
+    <p>حلول متكاملة في الأعمال المدنية والمعمارية والميكانيكية والكهربائية.</p>
+  </div>
+</section>
+
+<!-- CIVIL WORKS -->
+<section class="section">
+  <div class="container two-column">
+
+    <div class="fade-up">
+      <h2>الأعمال المدنية</h2>
+      <p>
+        تقدم شركة العماد الحديثة للمقاولات مجموعة واسعة من خدمات الأعمال المدنية التي تشكل الأساس الإنشائي لأي مشروع. تشمل أعمالنا تنفيذ الهياكل الخرسانية المسلحة، الأساسات، الجدران الساندة، أعمال الحفر والردم، التسوية، وأعمال البنية التحتية.
+      </p>
+      <p>
+        نقوم بتنفيذ العناصر الإنشائية مثل الأسقف، الكمرات، الأعمدة، الجدران القصية، والقواعد الخرسانية وفقاً للمواصفات الهندسية الصارمة ومعايير الجودة المعتمدة.
+      </p>
+    </div>
+
+    <div class="fade-up">
+      <img src="assets/civil-hero.jpg" class="service-image" alt="الأعمال المدنية">
+    </div>
+
+  </div>
+</section>
+
+<!-- ARCHITECTURAL WORKS -->
+<section class="section highlight">
+  <div class="container two-column">
+
+    <div class="fade-up">
+      <h2>الأعمال المعمارية</h2>
+      <p>
+        تقدم الشركة خدمات تشطيب معماري متكاملة تشمل التشطيبات الداخلية والخارجية، أعمال الواجهات، الدهانات، الأرضيات، الجبس، الكسوة، والأعمال الديكورية.
+      </p>
+      <p>
+        تشمل أعمال الواجهات تنفيذ أنظمة الألمنيوم والزجاج، الحجر الطبيعي، الألواح المركبة، والأعمال المعدنية المعمارية.
+      </p>
+    </div>
+
+    <div class="fade-up">
+      <img src="assets/architectural-main.jpg" class="service-image" alt="الأعمال المعمارية">
+    </div>
+
+  </div>
+</section>
+
+<!-- MEP SERVICES -->
+<section class="section">
+  <div class="container two-column">
+
+    <div class="fade-up">
+      <h2>أعمال الميكانيكا والكهرباء والسباكة (MEP)</h2>
+      <p>
+        تقدم شركة العماد الحديثة للمقاولات حلولاً متكاملة في أنظمة الميكانيكا والكهرباء والسباكة، بما يشمل أنظمة التكييف، الكهرباء، الإضاءة، التيار الضعيف، شبكات المياه والصرف الصحي، وأنظمة مكافحة الحريق.
+      </p>
+      <p>
+        نلتزم بالمعايير الدولية مثل ASHRAE و NEC و NFPA و IPC، بالإضافة إلى الأكواد السعودية المعتمدة.
+      </p>
+    </div>
+
+    <div class="fade-up">
+      <img src="assets/mep-main.jpg" class="service-image" alt="أعمال الميكانيكا والكهرباء والسباكة">
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <h4>شركة العماد الحديثة للمقاولات</h4>
+      <p>التميز الهندسي في الأعمال المدنية والمعمارية والميكانيكية والكهربائية</p>
+      <p>جدة، المملكة العربية السعودية</p>
+    </div>
+
+    <div>
+      <h4>تواصل معنا</h4>
+      <p>البريد الإلكتروني: info@elemadmodern.com</p>
+      <p>الهاتف: +966542647114</p>
+    </div>
+
+    <div>
+      <h4>روابط</h4>
+      <p><a href="services-ar.html">الخدمات</a></p>
+      <p><a href="projects-ar.html">المشاريع</a></p>
+      <p><a href="privacy-ar.html">سياسة الخصوصية</a></p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> شركة العماد الحديثة للمقاولات</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

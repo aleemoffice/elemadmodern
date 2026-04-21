@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Services | Elemad Modern for Contracting Co.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a href="index.html" class="logo">
+      <img src="assets/logo.png" alt="Elemad Modern Logo">
+      <div class="logo-text">
+        <span class="logo-name">Elemad Modern for Contracting Co.</span>
+        <span class="logo-tagline">Civil • Architectural • MEP Contracting</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+      <a href="index-ar.html" class="lang-switch">العربية</a>
+      <button id="darkToggle" class="dark-toggle">🌙</button>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Our Services</h1>
+    <p>Comprehensive civil, architectural, and MEP contracting solutions.</p>
+  </div>
+</section>
+
+<!-- CIVIL WORKS -->
+<section class="section">
+  <div class="container two-column">
+
+    <div class="fade-up">
+      <h2>Civil Works</h2>
+      <p>
+        Our civil engineering division forms the structural backbone of our contracting capabilities, providing comprehensive solutions that support the safe and durable development of buildings and infrastructure. Elemad Modern specializes in reinforced concrete works, foundations, structural framing, earthworks, excavation, grading, and site development.
+      </p>
+      <p>
+        We execute complex structural elements such as slabs, beams, columns, retaining walls, and shear walls with strict adherence to engineering specifications and rigorous quality control procedures. Our civil works also extend to infrastructure services including stormwater drainage, road construction, pavements, boundary walls, and utility corridors.
+      </p>
+    </div>
+
+    <div class="fade-up">
+      <img src="assets/civil-hero.jpg" class="service-image" alt="Civil Works">
+    </div>
+
+  </div>
+</section>
+
+<!-- ARCHITECTURAL WORKS -->
+<section class="section highlight">
+  <div class="container two-column">
+
+    <div class="fade-up">
+      <h2>Architectural Works</h2>
+      <p>
+        The architectural division delivers refined, high‑quality finishing and aesthetic solutions that elevate the visual and functional value of every project. We specialize in interior and exterior finishing, façade treatments, gypsum works, flooring, tiling, painting, cladding, and decorative elements aligned with modern design trends.
+      </p>
+      <p>
+        We execute façade systems including aluminum and glass works, stone cladding, architectural metalwork, and composite panels with precision and craftsmanship. Inside the building, we provide complete fit‑out solutions such as partitions, ceilings, joinery, lighting integration, and high‑end finishes tailored to commercial, residential, and institutional environments.
+      </p>
+    </div>
+
+    <div class="fade-up">
+      <img src="assets/architectural-main.jpg" class="service-image" alt="Architectural Works">
+    </div>
+
+  </div>
+</section>
+
+<!-- MEP SERVICES -->
+<section class="section">
+  <div class="container two-column">
+
+    <div class="fade-up">
+      <h2>MEP Services</h2>
+      <p>
+        Our Mechanical, Electrical, and Plumbing (MEP) division provides fully integrated building systems designed to ensure comfort, safety, efficiency, and long‑term operational reliability. We deliver complete HVAC installations, electrical distribution systems, lighting networks, low‑current systems, plumbing networks, drainage systems, and firefighting solutions.
+      </p>
+      <p>
+        We follow international standards such as ASHRAE, NEC, NFPA, IPC, and local Saudi regulations. Our services include ducting, chilled water systems, VRF/VRV systems, power distribution, grounding systems, water supply, drainage, pump systems, sprinklers, fire pumps, and alarm systems.
+      </p>
+    </div>
+
+    <div class="fade-up">
+      <img src="assets/mep-main.jpg" class="service-image" alt="MEP Services">
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <h4>Elemad Modern for Contracting Co.</h4>
+      <p>Engineering Excellence in Civil, Architectural & MEP Works</p>
+      <p>Jeddah, Saudi Arabia</p>
+    </div>
+
+    <div>
+      <h4>Contact</h4>
+      <p>Email: info@elemadmodern.com</p>
+      <p>Phone: +966542647114</p>
+    </div>
+
+    <div>
+      <h4>Links</h4>
+      <p><a href="services.html">Services</a></p>
+      <p><a href="projects.html">Projects</a></p>
+      <p><a href="privacy.html">Privacy Policy</a></p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Elemad Modern for Contracting Co.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Employee Portal | Elemad Modern for Contracting Co.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a href="index.html" class="logo">
+      <img src="assets/logo.png" alt="Elemad Modern Logo">
+      <div class="logo-text">
+        <span class="logo-name">Elemad Modern for Contracting Co.</span>
+        <span class="logo-tagline">Civil • Architectural • MEP Contracting</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+      <a href="employee-portal-ar.html" class="lang-switch">العربية</a>
+      <button id="darkToggle" class="dark-toggle">🌙</button>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Employee Portal</h1>
+    <p>Access your company email and internal support resources.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container two-column">
+
+    <div class="fade-up">
+      <h2>Employee Email Login</h2>
+      <p>
+        Elemad Modern employees can access their official company email accounts through our secure email service provider, Purelymail.
+      </p>
+
+      <p>Your email format:</p>
+      <p><strong>username@elemadmodern.com</strong></p>
+
+      <p>
+        For security reasons, we do not collect or store passwords on this website.
+        Please use the official Purelymail login page to sign in.
+      </p>
+
+      <a href="https://purelymail.com/login" class="btn btn-primary" target="_blank">
+        Go to Email Login
+      </a>
+
+      <h3 style="margin-top:30px;">Need Help?</h3>
+      <p><strong>Email:</strong> support@elemadmodern.com</p>
+      <p><strong>Phone:</strong> +966542647114</p>
+    </div>
+
+    <div class="fade-up">
+      <img src="assets/architectural-main.jpg" class="service-image" alt="Employee Portal">
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <h4>Elemad Modern for Contracting Co.</h4>
+      <p>Engineering Excellence in Civil, Architectural & MEP Works</p>
+      <p>Jeddah, Saudi Arabia</p>
+    </div>
+
+    <div>
+      <h4>Contact</h4>
+      <p>Email: info@elemadmodern.com</p>
+      <p>Phone: +966542647114</p>
+    </div>
+
+    <div>
+      <h4>Links</h4>
+      <p><a href="services.html">Services</a></p>
+      <p><a href="projects.html">Projects</a></p>
+      <p><a href="privacy.html">Privacy Policy</a></p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Elemad Modern for Contracting Co.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

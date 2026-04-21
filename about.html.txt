@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us | Elemad Modern for Contracting Co.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a href="index.html" class="logo">
+      <img src="assets/logo.png" alt="Elemad Modern Logo">
+      <div class="logo-text">
+        <span class="logo-name">Elemad Modern for Contracting Co.</span>
+        <span class="logo-tagline">Civil • Architectural • MEP Contracting</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+      <a href="index-ar.html" class="lang-switch">العربية</a>
+      <button id="darkToggle" class="dark-toggle">🌙</button>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>About Elemad Modern</h1>
+    <p>Engineering excellence in civil, architectural, and MEP contracting.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container two-column">
+
+    <div class="fade-up">
+      <h2>Who We Are</h2>
+      <p>
+        Elemad Modern for Contracting Co. is a forward‑thinking engineering and construction company committed to delivering reliable, high‑quality, and technically robust contracting solutions across Saudi Arabia. Built on a foundation of integrity, precision, and engineering excellence, the company provides a full suite of civil, architectural, and MEP services designed to meet the growing demands of modern infrastructure and development projects.
+      </p>
+
+      <p>
+        Our multidisciplinary team of engineers, project managers, supervisors, and skilled technicians combines deep technical knowledge with practical field expertise to ensure that every project is executed with accuracy, safety, and efficiency. We adhere strictly to Saudi building codes, international engineering standards, and best practices in project management.
+      </p>
+
+      <p>
+        Elemad Modern is dedicated to building long‑term partnerships with clients by delivering projects on schedule, within budget, and with exceptional attention to detail, making us a trusted partner for government, commercial, industrial, and private sector developments.
+      </p>
+    </div>
+
+    <div class="fade-up">
+      <img src="assets/architectural-main.jpg" class="about-image" alt="About Elemad Modern">
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <h4>Elemad Modern for Contracting Co.</h4>
+      <p>Engineering Excellence in Civil, Architectural & MEP Works</p>
+      <p>Jeddah, Saudi Arabia</p>
+    </div>
+
+    <div>
+      <h4>Contact</h4>
+      <p>Email: info@elemadmodern.com</p>
+      <p>Phone: +966542647114</p>
+    </div>
+
+    <div>
+      <h4>Links</h4>
+      <p><a href="services.html">Services</a></p>
+      <p><a href="projects.html">Projects</a></p>
+      <p><a href="privacy.html">Privacy Policy</a></p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Elemad Modern for Contracting Co.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

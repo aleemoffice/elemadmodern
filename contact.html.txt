@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us | Elemad Modern for Contracting Co.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a href="index.html" class="logo">
+      <img src="assets/logo.png" alt="Elemad Modern Logo">
+      <div class="logo-text">
+        <span class="logo-name">Elemad Modern for Contracting Co.</span>
+        <span class="logo-tagline">Civil • Architectural • MEP Contracting</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="index-ar.html" class="lang-switch">العربية</a>
+      <button id="darkToggle" class="dark-toggle">🌙</button>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>We are ready to support your next project.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container two-column">
+
+    <div class="fade-up">
+      <h2>Get in Touch</h2>
+      <p><strong>Email:</strong> info@elemadmodern.com</p>
+      <p><strong>Phone:</strong> <a href="tel:+966542647114">+966542647114</a></p>
+      <p><strong>Location:</strong> Jeddah, Saudi Arabia</p>
+
+      <h3>Business Hours</h3>
+      <p>Sunday – Thursday: 9:00 AM – 6:00 PM</p>
+      <p>Friday – Saturday: Closed</p>
+    </div>
+
+    <div class="fade-up">
+      <img src="assets/architectural-main.jpg" class="contact-image" alt="Contact Elemad Modern">
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <h4>Elemad Modern for Contracting Co.</h4>
+      <p>Engineering Excellence in Civil, Architectural & MEP Works</p>
+      <p>Jeddah, Saudi Arabia</p>
+    </div>
+
+    <div>
+      <h4>Contact</h4>
+      <p>Email: info@elemadmodern.com</p>
+      <p>Phone: +966542647114</p>
+    </div>
+
+    <div>
+      <h4>Links</h4>
+      <p><a href="services.html">Services</a></p>
+      <p><a href="projects.html">Projects</a></p>
+      <p><a href="privacy.html">Privacy Policy</a></p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Elemad Modern for Contracting Co.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
